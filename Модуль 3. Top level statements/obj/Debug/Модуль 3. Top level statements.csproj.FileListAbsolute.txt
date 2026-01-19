@@ -1,0 +1,2 @@
+C:\Users\ikuce\OneDrive\Desktop\ШАГ\C#\Домашні Завдання\Модуль 3. Top level statements\Модуль 3. Top level statements\obj\Debug\Модуль 3. Top level statements.csproj.AssemblyReference.cache
+C:\Users\ikuce\OneDrive\Desktop\ШАГ\C#\Домашні Завдання\Модуль 3. Top level statements\Модуль 3. Top level statements\obj\Debug\Модуль 3. Top level statements.csproj.CoreCompileInputs.cache

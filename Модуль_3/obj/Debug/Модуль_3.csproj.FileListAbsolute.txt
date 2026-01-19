@@ -1,0 +1,2 @@
+C:\Users\ikuce\OneDrive\Desktop\ШАГ\C#\Домашні_Завдання\Модуль_3\Модуль_3\obj\Debug\Модуль_3.csproj.AssemblyReference.cache
+C:\Users\ikuce\OneDrive\Desktop\ШАГ\C#\Домашні_Завдання\Модуль_3\Модуль_3\obj\Debug\Модуль_3.csproj.CoreCompileInputs.cache
